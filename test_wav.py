@@ -3,7 +3,7 @@ import sounddevice as sd
 import soundfile as sf
 
 sample_rate = 44100
-duration = 5
+duration = 60
 
 #Sinais de teste
 time = np.linspace (
